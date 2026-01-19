@@ -208,21 +208,3 @@ with credentials: <code data-start="1284" data-end="1301">admin / pfsense</code>
 </li>
 </ul>
 <hr data-start="2770" data-end="2773">
-<h2 data-start="2775" data-end="2804">Part 6 – DNS Configuration</h2>
-<h3 data-start="2806" data-end="2829">Reverse Lookup Zone</h3>
-<p data-start="2831" data-end="2856">Created reverse zone for:</p>
-<pre class="overflow-visible! px-0!" data-start="2857" data-end="2876"><div class="contain-inline-size rounded-2xl corner-superellipse/1.1 relative bg-token-sidebar-surface-primary"><div class="sticky top-[calc(--spacing(9)+var(--header-height))] @w-xl/main:top-9"><div class="absolute end-0 bottom-0 flex h-9 items-center pe-2"><div class="bg-token-bg-elevated-secondary text-token-text-secondary flex items-center gap-4 rounded-sm px-2 font-sans text-xs"></div></div></div><div class="overflow-y-auto p-4" dir="ltr"><code class="whitespace-pre!"><span><span>10.0.5.0/24
-</span></span></code></div></div></pre>
-<h3 data-start="2878" data-end="2899">A and PTR Records</h3>
-<p data-start="2901" data-end="2909">Created:</p>
-<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
-Hostname | IP
--- | --
-fw01 | 10.0.5.2
-ad01 | 10.0.5.5
-mgmt01 | 10.0.5.10
-
-</div></div>
-<p data-start="3037" data-end="3080">Verified PTR records exist for all systems.</p><!--EndFragment-->
-</body>
-</html>
