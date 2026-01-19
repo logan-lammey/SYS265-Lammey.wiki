@@ -1,6 +1,6 @@
 Passwords 
 BriskMint643
-
+## Important Commands
 <html>
 <body>
 <!--StartFragment--><h2 data-start="593" data-end="616">Network Architecture</h2>
@@ -217,4 +217,3 @@ mgmt01 | 10.0.5.10
 <p data-start="3037" data-end="3080">Verified PTR records exist for all systems.</p><!--EndFragment-->
 </body>
 </html>
-## Important Commands
