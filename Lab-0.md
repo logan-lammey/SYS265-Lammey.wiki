@@ -2,10 +2,13 @@ Passwords
 BriskMint643
 ## Outside Research
 * sconfig
+
 **I did not know you could use sconfig for setup on systems with gui. this is a command that is used to launch server config tools which is a text based interface that can be used to manage core settings on a windows server.**
 * Installing Via Service Core
+
 **This is the first time we have had an AD without a GUI installed so this was interesting to do. From my research it also seemed that using service core is more optimized for usage with less clutter and less memory usage. The main problem with it is its hard to learn and is not built to be user friendly.**
 * Using DNS through a separate computer with gui
+
 **It was cool to use mgmt01 to connect to ad01 to add dns and while it was easy from my research with server core it seemed like if I knew the commands to do it there it would've been better for me to do it manually without the gui.**
 <html>
 <body>
