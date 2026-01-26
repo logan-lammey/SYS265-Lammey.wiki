@@ -1,61 +1,59 @@
-Lab: Network Management (SNMP)
-Core Concepts
-Simple Network Management Protocol (SNMP)
+# Lab: Network Management (SNMP)
+
+## Core Concepts
+
+### Simple Network Management Protocol (SNMP)
 
 SNMP is a protocol used to monitor and manage network devices and servers. It allows a monitoring system to query devices for system information such as uptime, CPU usage, memory, and interface stats.
 
-SNMP Components
+### SNMP Components
 
-SNMP Agent – Runs on the target system (e.g., fw01, web01, ad01) and responds to SNMP requests.
+- **SNMP Agent** – Runs on the target system (e.g., fw01, web01, ad01) and responds to SNMP requests.
+- **SNMP Manager** – The system that sends SNMP queries (e.g., nmon01).
+- **MIB (Management Information Base)** – A structured database of objects that SNMP can query.
 
-SNMP Manager – The system that sends SNMP queries (e.g., nmon01).
-
-MIB (Management Information Base) – A structured database of objects that SNMP can query.
-
-Community Strings
+### Community Strings
 
 Community strings act like a shared password between the SNMP manager and the agent.
 
-rocommunity = read-only access
+- **rocommunity** = read-only access
+- In this lab, a community string such as `SYS265` is used.
 
-In this lab, a community string such as SYS265 is used.
+### SNMP Versions
 
-SNMP Versions
+- **SNMP v2c** – Used in this lab. Sends data and community strings in clear text.
+- **SNMP v3** – More secure. Supports authentication and encryption.
 
-SNMP v2c – Used in this lab. Sends data and community strings in clear text.
+### Security Implications
 
-SNMP v3 – More secure. Supports authentication and encryption.
+- SNMP v2c traffic is not encrypted.
+- Community strings can be captured with packet sniffing tools.
+- SNMP access should be restricted by IP and firewall rules.
 
-Security Implications
+## Useful Commands
 
-SNMP v2c traffic is not encrypted.
+### On nmon01 (SNMP Manager)
 
-Community strings can be captured with packet sniffing tools.
-
-SNMP access should be restricted by IP and firewall rules.
-
-Useful Commands
-On nmon01 (SNMP Manager)
-
-Install SNMP tools:
-
+**Install SNMP tools:**
+```bash
 sudo apt install snmp snmp-mibs-downloader -y
+```
 
-
-Verify DNS resolution:
-
+**Verify DNS resolution:**
+```bash
 nslookup fw01
 nslookup web01
 nslookup ad01
+```
 
-
-Query system information:
-
+**Query system information:**
+```bash
 snmpwalk -v2c -c SYS265 fw01 system
 snmpwalk -v2c -c SYS265 web01 system
 snmpwalk -v2c -c SYS265 ad01 system
+```
 
-
-Query all available SNMP data:
-
+**Query all available SNMP data:**
+```bash
 snmpwalk -v2c -c SYS265 ad01
+```
