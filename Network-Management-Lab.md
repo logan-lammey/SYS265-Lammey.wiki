@@ -1,3 +1,4 @@
+Lab: Network Management (SNMP)
 Core Concepts
 Simple Network Management Protocol (SNMP)
 
@@ -17,7 +18,7 @@ Community strings act like a shared password between the SNMP manager and the ag
 
 rocommunity = read-only access
 
-In this lab, SNMP uses a community string such as SYS265.
+In this lab, a community string such as SYS265 is used.
 
 SNMP Versions
 
@@ -27,9 +28,9 @@ SNMP v3 – More secure. Supports authentication and encryption.
 
 Security Implications
 
-SNMP v2c is insecure because traffic is not encrypted.
+SNMP v2c traffic is not encrypted.
 
-Community strings can be captured with tools like tcpdump.
+Community strings can be captured with packet sniffing tools.
 
 SNMP access should be restricted by IP and firewall rules.
 
