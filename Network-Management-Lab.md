@@ -57,3 +57,72 @@ snmpwalk -v2c -c SYS265 ad01 system
 ```bash
 snmpwalk -v2c -c SYS265 ad01
 ```
+## On web01 (SNMP Agent)
+
+**Install SNMP daemon:**
+```bash
+sudo apt install snmpd -y
+```
+
+**Backup default configuration:**
+```bash
+sudo cp /etc/snmp/snmpd.conf /etc/snmp/snmpd.conf.bak
+```
+
+**Edit SNMP configuration:**
+```bash
+sudo nano /etc/snmp/snmpd.conf
+```
+
+**Example minimal config:**
+```
+agentAddress udp:161
+rocommunity SYS265
+sysLocation Server Room
+sysContact Your Name
+```
+
+**Enable and start SNMP service:**
+```bash
+sudo systemctl enable snmpd
+sudo systemctl start snmpd
+```
+
+**Check SNMP service status:**
+```bash
+sudo systemctl status snmpd
+```
+
+**Allow SNMP through firewall:**
+```bash
+sudo ufw allow 161/udp
+```
+
+## On AD01 (Windows)
+
+**Open remote PowerShell session:**
+```powershell
+Enter-PSSession -ComputerName ad01
+```
+
+**Enable remote management firewall rules:**
+```powershell
+Enable-NetFirewallRule -DisplayGroup "Remote Event Log Management"
+```
+
+**Restart SNMP service:**
+```powershell
+Restart-Service SNMP
+```
+
+## Packet Capture (Security Demo)
+
+**Capture SNMP traffic on web01:**
+```bash
+sudo tcpdump -i eth0 port 161 -c 10 -A
+```
+
+**Trigger SNMP traffic from nmon01:**
+```bash
+snmpwalk -v2c -c SYS265 web01 system
+```
