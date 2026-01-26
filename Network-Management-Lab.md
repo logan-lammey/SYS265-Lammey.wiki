@@ -1,0 +1,60 @@
+Core Concepts
+Simple Network Management Protocol (SNMP)
+
+SNMP is a protocol used to monitor and manage network devices and servers. It allows a monitoring system to query devices for system information such as uptime, CPU usage, memory, and interface stats.
+
+SNMP Components
+
+SNMP Agent – Runs on the target system (e.g., fw01, web01, ad01) and responds to SNMP requests.
+
+SNMP Manager – The system that sends SNMP queries (e.g., nmon01).
+
+MIB (Management Information Base) – A structured database of objects that SNMP can query.
+
+Community Strings
+
+Community strings act like a shared password between the SNMP manager and the agent.
+
+rocommunity = read-only access
+
+In this lab, SNMP uses a community string such as SYS265.
+
+SNMP Versions
+
+SNMP v2c – Used in this lab. Sends data and community strings in clear text.
+
+SNMP v3 – More secure. Supports authentication and encryption.
+
+Security Implications
+
+SNMP v2c is insecure because traffic is not encrypted.
+
+Community strings can be captured with tools like tcpdump.
+
+SNMP access should be restricted by IP and firewall rules.
+
+Useful Commands
+On nmon01 (SNMP Manager)
+
+Install SNMP tools:
+
+sudo apt install snmp snmp-mibs-downloader -y
+
+
+Verify DNS resolution:
+
+nslookup fw01
+nslookup web01
+nslookup ad01
+
+
+Query system information:
+
+snmpwalk -v2c -c SYS265 fw01 system
+snmpwalk -v2c -c SYS265 web01 system
+snmpwalk -v2c -c SYS265 ad01 system
+
+
+Query all available SNMP data:
+
+snmpwalk -v2c -c SYS265 ad01
