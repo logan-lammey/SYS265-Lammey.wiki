@@ -1,6 +1,4 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><pre><code class="language-markdown"># SYS-265 – Docker Containerization Lab
+# SYS-265 – Docker Containerization Lab
 **Deliverable 11: Technical Journal Reflection**
 
 ## Overview
