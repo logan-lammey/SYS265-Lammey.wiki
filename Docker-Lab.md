@@ -29,6 +29,7 @@ network:
       nameservers:
         addresses:
           - 10.0.5.1
+yaml```
 Apply the configuration:
 
 sudo netplan apply
