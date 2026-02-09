@@ -17,7 +17,6 @@ Ubuntu Server uses **Netplan** for network configuration instead of the legacy n
 - Changes are applied using `netplan apply`
 
 ### Example Static IP Configuration
-```yaml
 network:
   version: 2
   ethernets:
@@ -29,7 +28,7 @@ network:
       nameservers:
         addresses:
           - 10.0.5.1
-yaml```
+
 Apply the configuration:
 
 sudo netplan apply
