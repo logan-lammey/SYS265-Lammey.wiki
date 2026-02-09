@@ -1,11 +1,5 @@
 # SYS-265 – Docker Containerization Lab
 
-Deliverable 11: Technical Journal
-
-## Overview
-
-In this lab, I deployed and configured a Docker host running Ubuntu Server. The work included configuring networking with Netplan, managing hostnames and users, installing Docker and Docker Compose, and deploying containerized applications including a Python web application and a WordPress stack. The lab focused on container fundamentals, Ubuntu-specific administration, and Docker networking concepts.
-
 ## Configuring Networking with Netplan on Ubuntu
 
 Ubuntu Server uses Netplan for network configuration instead of the legacy network scripts used by CentOS/Rocky Linux. Netplan configuration files are stored in /etc/netplan/ and use YAML syntax, which is strictly indentation-sensitive.
