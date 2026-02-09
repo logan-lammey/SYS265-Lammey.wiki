@@ -10,20 +10,6 @@ Key Takeaways:
 - Incorrect indentation will cause configuration failures
 - Changes are applied using netplan apply
 
-Example Static IP Configuration:
-
-network:
-  version: 2
-  ethernets:
-    ens160:
-      dhcp4: no
-      addresses:
-        - 10.0.5.12/24
-      gateway4: 10.0.5.1
-      nameservers:
-        addresses:
-          - 10.0.5.1
-
 Apply the configuration:
 
 sudo netplan apply
