@@ -28,10 +28,12 @@ network:
       nameservers:
         addresses:
           - 10.0.5.1
+
 </code></pre>
 <p>After updating the file:</p>
 <pre><code class="language-bash">sudo netplan apply
 </code></pre>
+
 <p>This configured the Docker host (docker01) with a persistent static IP, gateway, and DNS settings.</p>
 <hr>
 <h2>Hostname and System Identity Configuration</h2>
@@ -131,6 +133,3 @@ docker logs | View container logs
 </ul>
 <p>This approach is significantly more scalable and maintainable than running containers individually with <code>docker run</code>.</p>
 <pre><code></code></pre>
-</body></html><!--EndFragment-->
-</body>
-</html>
