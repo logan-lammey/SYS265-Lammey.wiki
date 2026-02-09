@@ -1,4 +1,4 @@
-# SYS-265 – Docker Containerization Lab
+# SYS-265 – Docker Lab
 
 ## Configuring Networking with Netplan on Ubuntu
 
